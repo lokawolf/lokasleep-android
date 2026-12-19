@@ -1,15 +1,17 @@
-# LokaSleep for Android
+# LokaSleep
 
-LokaSleep lets you listen to YouTube playlists as audio with your screen off. Use it for stories, interviews, talks, music, or anything else you like to listen to.
+LokaSleep for Android plays audio from a shared or pasted YouTube video or playlist link. It supports screen-off playback, track selection, a sleep timer from 1 to 150 minutes, and resuming the last track and position. Choose English or German at first launch or from Settings.
 
-## How to listen
+## Download
 
-1. Copy a YouTube playlist link and paste it into LokaSleep. You can also share the link directly from YouTube to LokaSleep.
-2. Start listening from the beginning or select a track by name or number. LokaSleep plays available tracks in playlist order.
-3. Turn off your screen and keep listening. Set a sleep timer before bed, for example for **80 minutes**. Playback stops automatically when the timer ends.
+Get the signed APK from [GitHub Releases](https://github.com/lokawolf/lokasleep-android/releases). LokaSleep requires Android 9 or later and an ARM device. The public app has its own signing identity and installs alongside earlier private LokaSleep test builds. It starts with its own local playback history.
 
-LokaSleep streams the audio without keeping a permanent local copy. Tap **Resume** to return to your most recently played track and listening position, with its playlist when available.
+## Build
 
-## Release status
+Use JDK 17 or later, Android SDK Platform 36, and Android Build Tools 35.0.0. Set ANDROID_HOME and JAVA_HOME. From the repository directory run `sh ./gradlew :app:assembleRelease` on macOS or Linux, or `gradlew.bat :app:assembleRelease` on Windows. The Gradle wrapper obtains the pinned Gradle distribution and dependencies. The release task produces an unsigned APK under `app/build/outputs/apk/release`.
 
-A public Android download is in preparation.
+## Sources and network use
+
+The app's own source is GPL-3.0-or-later. See [the license](LICENSE.txt), [runtime sources and build recipes](RUNTIME-SOURCES.md), and [third-party notices](app/src/main/assets/THIRD_PARTY_NOTICES.txt).
+
+LokaSleep uses an unofficial YouTube integration. After you confirm playback, it contacts YouTube and the relevant media servers. Use the app only for content and access you are allowed to use under applicable law and the service terms. Availability may change. The app keeps the last playback position on the device.

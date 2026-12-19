@@ -1,0 +1,33 @@
+LokaSleep 1.0
+
+Eigener Code: GPL-3.0-or-later. Linknormalisierung, Prozessverwaltung und
+Gestaltungswerte aus dem LokaYouDownload-Projekt des Autors adaptiert.
+LS-006-Intromotiv: eigener lokaler Vektor. Wortzug „LokaSleep“ als lokale
+Vektorpfade aus Segoe UI Semibold; keine Schriftdatei oder externe Schriftabfrage.
+Media3-Dienstkonzept aus LokaMusic; keine Signaturschlüssel oder Nutzerdaten übernommen.
+Vollständiger GPL-Text: GPL-3.0.txt und LICENSE.txt im Projekt.
+
+yt-dlp 2026.10.26, unveränderte offizielle Zipimport-Ausgabe:
+https://github.com/yt-dlp/yt-dlp/releases/tag/2026.10.26
+SHA-256 e51e69e89489f199530f13d32a4342da3ddb2cf34842f364603a066db05afbf3
+Kern Unlicense; zusätzliche Komponenten einschließlich yt-dlp-ejs mit ihren
+unveränderten Lizenztexten innerhalb der Ausgabe.
+
+Android-Python und QuickJS-NG aus YoutubeDL-Android Next v1.5.0:
+https://github.com/hussain-najeb/youtubedl-android-next/tree/ba0ca5e71bdfc5664311aeb0df11a9e70f7c53c2
+Python: PSF; QuickJS-NG: MIT; Begleitbibliotheken entsprechend ihrer Lizenz.
+Das Python-Paket wurde ohne die optionalen Curl-CFFI/CFFI-Module neu gepackt.
+Die App enthält keine FFmpeg- oder Aria2-Binärdateien.
+Quellstände, Rezepte und der Repack-Schritt sind in RUNTIME-SOURCES.md dokumentiert:
+https://github.com/lokawolf/lokasleep-android/blob/v1.0/RUNTIME-SOURCES.md
+Apache Commons Compress 1.28.0 (Apache-2.0) und XZ for Java 1.10 (0BSD)
+lesen die lokalen Tar-XZ-Pakete.
+
+AndroidX Media3 1.11.1, Jetpack Compose BOM 2025.11.01, Activity 1.11.0,
+Kotlin 2.3.21 und transitive Bibliotheken (u.a. coroutines, Guava, Jackson,
+Apache Commons): überwiegend Apache-2.0, zusätzliche Komponentenhinweise gelten.
+https://github.com/androidx/media/blob/release/LICENSE
+https://www.apache.org/licenses/LICENSE-2.0
+
+Quellcode, feste Buildkonfiguration und Bauanleitung gehören zum Projekt LokaSleep.
+YouTube-Inhalte und Marken sind nicht Teil der eigenen Softwarelizenz.
